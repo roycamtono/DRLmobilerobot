@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+catkin_ws/build/
+catkin_ws/devel/
+*.zip
+*.mp4
+.vscode/
+code/2dDRLnav/TD3/runs/*/
+code/2dDRLnav/TD3/pytorch_models/*.pth
+code/2dDRLnav/TD3/results/*.npy
